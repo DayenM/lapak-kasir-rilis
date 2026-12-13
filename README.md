@@ -1,6 +1,6 @@
-# Lapak Kasir — unduhan resmi
+# Kasyen — unduhan resmi
 
-Unduh installer terbaru di halaman [Releases](https://github.com/DayenM/lapak-kasir-rilis/releases/latest).
+Aplikasi kasir Kasyen (dulu bernama Lapak Kasir). Unduh installer terbaru di halaman [Releases](https://github.com/DayenM/lapak-kasir-rilis/releases/latest).
 
 Windows mungkin menampilkan peringatan SmartScreen karena installer belum bertanda tangan digital: pilih **More info → Run anyway**.
 
